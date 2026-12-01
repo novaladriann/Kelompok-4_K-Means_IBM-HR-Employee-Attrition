@@ -1,0 +1,98 @@
+{
+  "k_terpilih": 3,
+  "asal_k": "ditetapkan kelompok lewat K_KELOMPOK (usulan otomatis: 2)",
+  "himpunan_A": {
+    "fitur": [
+      "Age",
+      "MonthlyIncome",
+      "TotalWorkingYears",
+      "YearsAtCompany",
+      "YearsSinceLastPromotion",
+      "NumCompaniesWorked",
+      "DistanceFromHome",
+      "JobSatisfaction",
+      "EnvironmentSatisfaction",
+      "WorkLifeBalance",
+      "JobInvolvement",
+      "OverTime_Yes"
+    ],
+    "silhouette": 0.1274,
+    "davies_bouldin": 2.2982,
+    "inertia": 13535.94
+  },
+  "himpunan_B": {
+    "fitur": [
+      "Age",
+      "MonthlyIncome",
+      "TotalWorkingYears",
+      "YearsAtCompany",
+      "YearsSinceLastPromotion",
+      "OverTime_Yes"
+    ],
+    "silhouette": 0.3092,
+    "davies_bouldin": 1.2465,
+    "inertia": 4747.69
+  },
+  "dibuang_kembar": [],
+  "dibuang_datar": [
+    "JobInvolvement",
+    "WorkLifeBalance",
+    "DistanceFromHome",
+    "JobSatisfaction",
+    "EnvironmentSatisfaction",
+    "NumCompaniesWorked"
+  ],
+  "himpunan_terpilih": "B",
+  "fitur_terpilih": [
+    "Age",
+    "MonthlyIncome",
+    "TotalWorkingYears",
+    "YearsAtCompany",
+    "YearsSinceLastPromotion",
+    "OverTime_Yes"
+  ],
+  "metrik_utama": {
+    "silhouette": 0.3092
+  },
+  "metrik_pendukung": {
+    "inertia": 4747.69,
+    "davies_bouldin": 1.2465
+  },
+  "catatan": "Membuang fitur yang tidak membedakan klaster menaikkan mutu pemisahan. Fitur semacam itu hanya menambah dimensi tanpa menambah informasi, sehingga melemahkan perhitungan jarak.",
+  "jumlah_anggota": {
+    "0": 801,
+    "1": 343,
+    "2": 326
+  },
+  "profil_relatif": {
+    "0": {
+      "Age": -0.3,
+      "MonthlyIncome": -0.42,
+      "TotalWorkingYears": -0.43,
+      "YearsAtCompany": -0.32,
+      "YearsSinceLastPromotion": -0.28,
+      "OverTime_Yes": -0.63
+    },
+    "1": {
+      "Age": 0.93,
+      "MonthlyIncome": 1.34,
+      "TotalWorkingYears": 1.39,
+      "YearsAtCompany": 1.09,
+      "YearsSinceLastPromotion": 0.88,
+      "OverTime_Yes": -0.05
+    },
+    "2": {
+      "Age": -0.24,
+      "MonthlyIncome": -0.37,
+      "TotalWorkingYears": -0.4,
+      "YearsAtCompany": -0.37,
+      "YearsSinceLastPromotion": -0.24,
+      "OverTime_Yes": 1.59
+    }
+  },
+  "nama_otomatis": {
+    "0": "OverTime_Yes rendah, TotalWorkingYears rendah",
+    "1": "TotalWorkingYears tinggi, MonthlyIncome tinggi",
+    "2": "OverTime_Yes tinggi, TotalWorkingYears rendah"
+  }
+}
