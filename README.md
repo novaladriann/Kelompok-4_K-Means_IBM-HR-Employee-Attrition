@@ -19,14 +19,14 @@ Repositori ini mendokumentasikan pengerjaan proyek akhir mata kuliah Pembelajara
 
 ## 2. Anggota Kelompok dan Pembagian Varian
 
-Seluruh anggota mengerjakan tahap penyiapan data (Pertemuan 12), perbandingan kriteria & pemilihan fitur (Bagian 5), penyimpanan model, pengembangan aplikasi web, serta pelaporan secara bersama. Tahap eksperimen tiga varian dikerjakan masing-masing anggota secara mandiri di atas `data/data_bersih.csv`, penskalaan (`StandardScaler`), dan nilai acak (`SEED = 42`) yang sama.
+Seluruh anggota mengerjakan tahap penyiapan data (Pertemuan 12), perbandingan kriteria & pemilihan fitur (Bagian 5), penyimpanan model, pengembangan aplikasi web, serta pelaporan secara bersama. Tahap eksperimen tiga varian dikerjakan masing-masing anggota secara mandiri di atas `Pertemuan_12_Penyiapan_Data/data/data_bersih.csv`, penskalaan (`StandardScaler`), dan nilai acak (`SEED = 42`) yang sama.
 
 | Anggota | NIM | Varian | Kriteria & Fokus Pengerjaan | Notebook |
 | :--- | :--- | :--- | :--- | :--- |
-| Noval Adrian | 2488010018 | Varian 1 — Penentuan k | **Metode Elbow (Inertia)** untuk k = 2 sampai 10 dan penentuan titik siku (jarak tegak lurus terjauh) | `notebook/03_varian_1.ipynb` |
-| Faqih Huddin SM. | 2488010061 | Varian 2 — Validasi k | **Silhouette Score** untuk k = 2 sampai 10 beserta diagram silhouette per sampel | `notebook/03_varian_2.ipynb` |
-| Irfan Mubarok | 2488010075 | Varian 3 — Validasi k | **Davies-Bouldin Index** untuk k = 2 sampai 10 dengan pemeriksa silang Calinski-Harabasz | `notebook/03_varian_3.ipynb` |
-| Kelompok 4 | - | Bagian 5 — Evaluasi & Fitur | Perbandingan tiga kriteria penentuan k dan pemilihan himpunan fitur final | `notebook/04_perbandingan.ipynb` |
+| Noval Adrian | 2488010018 | Varian 1 — Penentuan k | **Metode Elbow (Inertia)** untuk k = 2 sampai 10 dan penentuan titik siku (jarak tegak lurus terjauh) | `Pertemuan_13_Varian_Opsi_B/P13_Anggota_1_Varian_Elbow.ipynb` |
+| Faqih Huddin SM. | 2488010061 | Varian 2 — Validasi k | **Silhouette Score** untuk k = 2 sampai 10 beserta diagram silhouette per sampel | `Pertemuan_13_Varian_Opsi_B/P13_Anggota_2_Varian_Silhouette.ipynb` |
+| Irfan Mubarok | 2488010075 | Varian 3 — Validasi k | **Davies-Bouldin Index** untuk k = 2 sampai 10 dengan pemeriksa silang Calinski-Harabasz | `Pertemuan_13_Varian_Opsi_B/P13_Anggota_3_Varian_Davies_Bouldin.ipynb` |
+| Kelompok 4 | - | Bagian 5 — Evaluasi & Fitur | Perbandingan tiga kriteria penentuan k dan pemilihan himpunan fitur final | `Pertemuan_13_Varian_Opsi_B/P13_Kelompok_Perbandingan_dan_Fitur.ipynb` |
 
 ---
 
@@ -36,9 +36,9 @@ Dataset yang digunakan adalah **IBM HR Analytics Employee Attrition & Performanc
 
 * **Sumber Kaggle:** [IBM HR Analytics Employee Attrition](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset)
 * **Slug `kagglehub`:** `pavansubhasht/ibm-hr-analytics-attrition-dataset`
-* **Ukuran data mentah (`data/raw.csv`):** 1.470 baris dan 35 kolom
+* **Ukuran data mentah (`Pertemuan_12_Penyiapan_Data/data/raw.csv`):** 1.470 baris dan 35 kolom
 * **Unit analisis:** Satu baris mewakili **satu orang karyawan unik** (terverifikasi dari 1.470 nilai unik pada `EmployeeNumber` dan 0 baris duplikat).
-* **Ukuran data bersih (`data/data_bersih.csv`):** 1.470 baris dan 13 kolom (1 kolom identitas teks `EmployeeNumber` berformat `EMP_*` + 12 fitur numerik/ordinal/biner kandidat klastering).
+* **Ukuran data bersih (`Pertemuan_12_Penyiapan_Data/data/data_bersih.csv`):** 1.470 baris dan 13 kolom (1 kolom identitas teks `EmployeeNumber` berformat `EMP_*` + 12 fitur numerik/ordinal/biner kandidat klastering).
 
 **12 Fitur Kandidat Segmentasi:**
 `Age`, `MonthlyIncome`, `TotalWorkingYears`, `YearsAtCompany`, `YearsSinceLastPromotion`, `NumCompaniesWorked`, `DistanceFromHome`, `JobSatisfaction`, `EnvironmentSatisfaction`, `WorkLifeBalance`, `JobInvolvement`, dan `OverTime_Yes`.
@@ -49,7 +49,7 @@ Dataset yang digunakan adalah **IBM HR Analytics Employee Attrition & Performanc
 
 ## 4. Pernyataan Urutan Kerja (Progres 1 — Penyiapan Data)
 
-> Pada cabang klastering tidak ada pemisahan data latih dan data uji, karena tidak ada label target yang diuji. Pembersihan dilakukan satu kali atas seluruh 1.470 baris data: pemeriksaan duplikat (0 baris dibuang), pemisahan kolom identitas `EmployeeNumber` (diformat sebagai teks `EMP_*` agar tidak terbaca sebagai fitur numerik), pembuangan tiga kolom konstan (`EmployeeCount`, `StandardHours`, `Over18`), konversi biner `OverTime` menjadi `OverTime_Yes` (0/1), pemilihan 12 fitur kandidat sesuai proposal (dengan menyisihkan label `Attrition`, atribut kategori interpretasi, tiga kolom tarif tak terverifikasi, serta `JobLevel` yang berkorelasi 0,950 dengan `MonthlyIncome`), pemeriksaan nilai hilang (0 nilai diimputasi), lalu pembatasan pencilan (*clipping*) dengan IQR 1,5 pada 440 nilai ekstrem di 5 fitur numerik tanpa menghapus baris observasi. Hasilnya disimpan sebagai `data/data_bersih.csv` (1.470 baris, 12 fitur numerik + 1 kolom identitas teks) dan dipakai ketiga varian apa adanya. Penskalaan tidak dilakukan pada tahap pembersihan, melainkan di dalam tiap varian dan sekali lagi saat model final dilatih: `StandardScaler` di-*fit* satu kali pada data bersih, lalu disimpan sebagai `scaler.pkl` dan dipakai aplikasi web dengan `transform`, bukan `fit_transform`.
+> Pada cabang klastering tidak ada pemisahan data latih dan data uji, karena tidak ada label target yang diuji. Pembersihan dilakukan satu kali atas seluruh 1.470 baris data: pemeriksaan duplikat (0 baris dibuang), pemisahan kolom identitas `EmployeeNumber` (diformat sebagai teks `EMP_*` agar tidak terbaca sebagai fitur numerik), pembuangan tiga kolom konstan (`EmployeeCount`, `StandardHours`, `Over18`), konversi biner `OverTime` menjadi `OverTime_Yes` (0/1), pemilihan 12 fitur kandidat sesuai proposal (dengan menyisihkan label `Attrition`, atribut kategori interpretasi, tiga kolom tarif tak terverifikasi, serta `JobLevel` yang berkorelasi 0,950 dengan `MonthlyIncome`), pemeriksaan nilai hilang (0 nilai diimputasi), lalu pembatasan pencilan (*clipping*) dengan IQR 1,5 pada 440 nilai ekstrem di 5 fitur numerik tanpa menghapus baris observasi. Hasilnya disimpan sebagai `Pertemuan_12_Penyiapan_Data/data/data_bersih.csv` (1.470 baris, 12 fitur numerik + 1 kolom identitas teks) dan dipakai ketiga varian apa adanya. Penskalaan tidak dilakukan pada tahap pembersihan, melainkan di dalam tiap varian dan sekali lagi saat model final dilatih: `StandardScaler` di-*fit* satu kali pada data bersih, lalu disimpan sebagai `scaler.pkl` dan dipakai aplikasi web dengan `transform`, bukan `fit_transform`.
 
 **Mengapa urutan kerja berbeda dari cabang klasifikasi?**  
 Pada klasifikasi (k-NN, Naive Bayes), urutan wajibnya adalah bersihkan data, pisahkan data latih dan uji, lalu skalakan agar statistik data uji tidak bocor ke pelatihan. Pada klastering tanpa label tidak ada pemisahan latih-uji; pembersihan dilakukan sekali atas seluruh data, dan yang dijaga adalah **kesamaan perlakuan serta skala antara notebook dan aplikasi web**.
@@ -117,11 +117,21 @@ Kelompok-4_K-Means_IBM-HR-Employee-Attrition/
 ├── README.md
 ├── laporan/
 │   └── proposal.pdf                     # Proposal proyek akhir
+├── Pertemuan_12_Penyiapan_Data/
+│   ├── data/
+│   │   ├── raw.csv                      # [P12] Salinan mentah dari Kaggle (tidak pernah diubah)
+│   │   └── data_bersih.csv              # [P12] Data bersih bersama (1.470 x 13)
+│   ├── Pertemuan_12_Penyiapan_Data.ipynb  # [P12] Penyiapan data & EDA (Colab)
+│   └── alat.py                          # [P12] Modul bersama ketiga varian
+├── Pertemuan_13_Varian_Opsi_B/
+│   ├── P13_Anggota_1_Varian_Elbow.ipynb          # Varian 1 (Noval)
+│   ├── P13_Anggota_2_Varian_Silhouette.ipynb     # Varian 2 (Faqih)
+│   ├── P13_Anggota_3_Varian_Davies_Bouldin.ipynb # Varian 3 (Irfan)
+│   ├── P13_Kelompok_Perbandingan_dan_Fitur.ipynb # Bagian 5 (Kelompok)
+│   ├── varian1.json  varian2.json  varian3.json  # Hasil tiap varian
+│   └── model.pkl, scaler.pkl, fitur.pkl, segmen.json  # [P14] model final (menyusul)
 ├── data/
-│   ├── raw.csv                          # [P12] Salinan mentah dari Kaggle (tidak pernah diubah)
-│   ├── data_bersih.csv                  # [P12] Data bersih bersama (1.470 x 13)
 │   ├── kamus_data.csv                   # Dokumentasi arti, satuan, dan peran 33 kolom
-│   ├── hasil_varian/                    # [P13] varian1.json, varian2.json, varian3.json
 │   ├── keputusan_k.json                 # [P13] Keputusan k final kelompok
 │   ├── tabel_perbandingan.md            # [P13] Tabel perbandingan 3 kriteria
 │   ├── tabel_perbandingan.csv           # [P13] Versi CSV tabel perbandingan
@@ -134,15 +144,12 @@ Kelompok-4_K-Means_IBM-HR-Employee-Attrition/
 │   ├── varian3_davies_bouldin.png       # [P13] Grafik Davies-Bouldin & CH (Anggota 3)
 │   └── pemilihan_fitur.png              # [P13] Perbandingan fitur & PCA klaster
 ├── notebook/
-│   ├── 01_penyiapan_data.ipynb          # [P12] Notebook penyiapan data & EDA (Colab)
-│   ├── 03_varian_1.ipynb                # [P13] Varian 1 — Elbow (Noval)
-│   ├── 03_varian_2.ipynb                # [P13] Varian 2 — Silhouette (Faqih)
-│   ├── 03_varian_3.ipynb                # [P13] Varian 3 — Davies-Bouldin (Irfan)
-│   └── 04_perbandingan.ipynb            # [P13] Perbandingan kriteria & fitur (Kelompok)
-├── model/                               # [P14] model.pkl, scaler.pkl, fitur.pkl, segmen.json
+│   └── 01_eksplorasi.ipynb              # Eksplorasi awal (arsip)
 ├── app.py                               # [P14] Aplikasi web segmentasi karyawan
 └── requirements.txt                     # [P14] Daftar pustaka (scikit-learn==1.6.1)
 ~~~
+
+> Catatan: folder kerja di Google Drive memakai struktur `data/`, `gambar/`, `model/` yang dibaca secara relatif oleh `alat.py`; struktur folder GitHub di atas mengikuti pohon luaran Pertemuan 12 dan 13.
 
 *(Berkas bertanda `[P12]` telah selesai pada Progres 1; berkas `[P13]` dan `[P14]` ditambahkan pada pertemuan berikutnya.)*
 
@@ -151,7 +158,7 @@ Kelompok-4_K-Means_IBM-HR-Employee-Attrition/
 ## 7. Cara Menjalankan
 
 ### Menjalankan Notebook Penyiapan Data (Google Colab)
-1. Buka `notebook/01_penyiapan_data.ipynb` di Google Colaboratory, lalu pilih **File > Save a copy in Drive**.
+1. Buka `Pertemuan_12_Penyiapan_Data/Pertemuan_12_Penyiapan_Data.ipynb` di Google Colaboratory, lalu pilih **File > Save a copy in Drive**.
 2. Jalankan **Bagian 0 (Persiapan)** untuk menghubungkan Google Drive (`MyDrive/ProyekML_KlasteringKMeans`), memuat pustaka, dan menulis modul bersama `alat.py`.
 3. Jalankan **Bagian 1 (Sel 1.1–1.8)** secara berurutan. Dataset diunduh otomatis melalui `kagglehub` (`pavansubhasht/ibm-hr-analytics-attrition-dataset`), dibersihkan, lalu disimpan ke folder Drive bersama sebagai `data/raw.csv`, `data/data_bersih.csv`, `gambar/eda_distribusi.png`, dan `gambar/eda_korelasi.png`.
 4. Versi pustaka utama yang dicatat saat eksekusi di Colab: `scikit-learn == 1.6.1`.
