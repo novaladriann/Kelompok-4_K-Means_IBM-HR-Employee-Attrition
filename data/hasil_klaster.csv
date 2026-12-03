@@ -1,0 +1,1471 @@
+Age,MonthlyIncome,TotalWorkingYears,YearsAtCompany,YearsSinceLastPromotion,OverTime_Yes,cluster,segmen
+41,5993,8.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+49,5130,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,2090,7.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,2909,8.0,8,3.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,3468,6.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,3068,8.0,7,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+59,2670,12.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,2693,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,9526,10.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,5237,17.0,7,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,2426,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,4193,10.0,9,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,2911,5.0,5,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2661,3.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2028,6.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,9980,10.0,10,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,3298,7.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+22,2935,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+53,15427,28.5,18,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,3944,6.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+24,4011,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,3407,10.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,11994,13.0,12,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+21,1232,0.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2960,8.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,16581,26.0,14,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,3919,10.0,10,6.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,6825,10.0,9,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,10248,24.0,18,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+46,16581,22.0,2,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,2496,7.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,6465,9.0,4,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,2206,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,2086,19.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,2293,6.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,2645,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,2683,3.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,2014,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,3419,6.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,5376,10.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,1951,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2341,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2293,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,8726,9.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,4011,12.0,12,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,16581,23.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,4568,10.0,9,7.5,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,3022,8.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,5772,14.0,9,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,2269,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,5381,23.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+28,3441,2.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+44,5454,9.0,4,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,9884,10.0,4,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,4157,5.0,2,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,13458,15.0,15,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,9069,9.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,4014,4.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,5915,10.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,5993,7.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,6162,9.0,9,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,2406,10.0,10,7.5,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,28.5,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+59,7637,28.0,18,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,10096,17.0,17,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+55,14756,21.0,5,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,6499,6.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,9724,25.0,1,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,2194,5.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,3388,2.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+59,5473,20.0,4,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,2703,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,2501,1.0,1,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,6220,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,3038,5.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,4424,11.0,11,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,4312,16.0,15,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,13245,17.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,13664,16.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,5021,16.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,5126,10.0,10,3.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,2859,6.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,10239,24.0,1,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,5329,17.0,13,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,4325,5.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+56,7260,28.5,6,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+23,2322,3.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,2075,10.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,4152,11.0,11,7.5,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,9619,9.0,9,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,13503,22.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+51,5441,11.0,10,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,5209,11.0,11,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+46,10673,21.0,10,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,5010,12.0,11,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+54,13549,16.0,4,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+24,4999,4.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,4221,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+58,13872,28.5,18,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,2042,17.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,2073,7.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,2956,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+20,2926,1.0,1,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,4809,16.0,16,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,5163,17.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+59,16581,28.5,3,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+50,16581,28.0,8,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+25,5744,6.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+25,2889,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+22,2871,1.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,7484,23.0,13,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,6074,9.0,9,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+54,16581,23.0,5,4.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+24,2774,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,4505,12.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,7428,12.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,11631,14.0,11,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,9738,10.0,9,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,2835,7.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,16581,25.0,18,4.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,2613,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,6146,8.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+56,4963,7.0,5,4.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+51,16581,23.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,6172,12.0,7,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,2368,5.0,5,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+58,10312,28.5,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+19,1675,0.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+22,2523,3.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,6567,16.0,15,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+43,4739,18.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,9208,16.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,4559,4.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+41,8189,12.0,9,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,2942,8.0,8,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,4941,7.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,10650,18.0,4,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,5902,17.0,15,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+25,8639,6.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,6347,12.0,11,4.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,4200,10.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,3452,9.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,4317,19.0,3,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,2632,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,4668,9.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,3204,8.0,3,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,2720,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,16581,21.0,7,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,2238,7.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+19,1483,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,5605,20.0,18,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,7295,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,2306,13.0,7,4.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+45,2348,20.0,17,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,8998,9.0,9,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,4319,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,6132,10.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+58,3346,9.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,10855,15.0,12,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,2231,6.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+22,2323,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2024,6.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2713,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+57,9439,12.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,2566,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+50,16581,21.0,5,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,2451,13.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,9419,12.0,10,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,8686,12.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,3038,8.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,3058,6.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+19,2325,1.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,2088,13.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,3072,12.0,12,6.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,5006,9.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+56,4257,19.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,2500,4.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+19,1102,1.0,1,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,10453,24.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,2288,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,3929,7.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,2311,9.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,3140,4.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+50,3690,5.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,4450,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,2756,8.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,16581,21.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+55,16581,28.5,18,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,9547,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,13734,21.0,7,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+52,16581,28.5,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+27,2279,7.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5916,8.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,2089,7.0,5,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,16581,22.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+37,3564,8.0,8,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,4425,10.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,5265,11.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,6553,14.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,6261,9.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,4298,6.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,6804,7.0,7,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,3815,5.0,5,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,2741,15.0,7,3.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,6673,17.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,7639,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+22,2328,4.0,4,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+36,2153,8.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,4876,5.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,9396,17.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,10400,14.0,14,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,8474,12.0,11,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,9981,7.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,12490,16.0,10,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,2657,8.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+41,13591,16.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,6696,9.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2058,7.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,8865,23.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+54,5940,16.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,5914,16.0,13,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,2622,7.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,12185,10.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,10609,17.0,16,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,4345,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+59,2177,7.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,2793,13.0,9,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,7918,11.0,11,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,8789,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2389,4.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+52,3212,6.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,16581,22.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+59,2267,7.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,28.5,7,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,2436,8.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,16064,22.0,17,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,2707,13.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,16581,28.5,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,3931,6.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,3730,4.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+39,2232,7.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,4465,4.0,3,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,3072,17.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,3319,9.0,9,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,16581,25.0,18,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,13675,9.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,2911,2.0,2,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,5957,13.0,11,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,3920,17.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,6434,9.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,10048,17.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,10938,20.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,2340,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,6545,10.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,6931,10.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,4898,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,2593,10.0,9,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,16581,22.0,18,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+51,2723,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,3479,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,2794,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,5249,13.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,2176,9.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,16581,28.0,7,7.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,3485,5.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,6644,10.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,5582,10.0,9,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,4000,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,13496,21.0,18,4.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,3210,16.0,15,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+55,16581,28.5,18,4.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+47,11849,10.0,10,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,2070,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,6502,7.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+21,3230,3.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,13603,15.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,11996,10.0,7,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,5605,8.0,8,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,6397,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,28.0,10,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+53,16581,21.0,5,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+42,4907,20.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,4554,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,5415,12.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,4741,5.0,5,3.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,2115,17.0,17,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,3161,19.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,5745,10.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2373,5.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+28,3310,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,16581,22.0,3,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,4485,10.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,2789,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,5828,8.0,8,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,2326,4.0,4,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,13525,23.0,18,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+18,1420,0.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,8020,12.0,11,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,3688,4.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,5482,13.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,16015,22.0,18,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+18,1200,0.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,5661,9.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,6929,10.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,9613,19.0,18,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,5674,11.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,5484,13.0,13,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,12061,19.0,10,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+58,5660,12.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,4821,6.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,6410,9.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,5210,24.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,2695,3.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,11878,12.0,10,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,16581,21.0,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+43,2455,9.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,13964,25.0,7,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+52,4941,11.0,8,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+27,2478,4.0,4,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,5228,13.0,13,7.5,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,4478,5.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,7547,13.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,5055,10.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,3464,5.0,3,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,5775,11.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,8943,10.0,10,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,16581,21.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,5238,12.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,4682,9.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,16581,21.0,3,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+43,5257,9.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,6349,6.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+54,4869,20.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,9985,10.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,3697,12.0,10,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,7457,6.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,2119,7.0,7,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,3983,4.0,3,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,6118,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,6214,8.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,6347,8.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,11510,12.0,11,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,7143,11.0,11,4.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,8268,7.0,7,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,8095,17.0,16,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+23,2904,4.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,6032,8.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+47,2976,5.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,15992,16.0,1,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,4649,4.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,2696,4.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,2370,8.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,12504,15.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,5974,13.0,7,6.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,4736,4.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,5296,8.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,6781,14.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+21,2174,3.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+36,6653,7.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,9699,16.0,13,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+57,6755,15.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,2213,10.0,7,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+21,2610,3.0,3,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,2851,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,3452,17.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,5258,7.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,9355,8.0,8,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+50,10496,20.0,4,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,6380,8.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,2657,3.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+21,2716,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2201,6.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,6540,10.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,3816,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,5253,7.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,10965,26.0,5,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+51,4936,18.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,2543,6.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,5304,9.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+55,16581,28.5,5,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+24,4260,5.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,2476,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,3102,7.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+22,2244,2.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,7596,10.0,10,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,2285,3.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,3034,18.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,5715,8.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,2576,8.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,4197,18.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,14336,25.0,18,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,3448,20.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+54,16581,24.0,4,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,6538,6.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,4306,13.0,13,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,2258,8.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,4522,8.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+25,4487,5.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,4449,15.0,13,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,2218,4.0,4,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,16581,21.0,18,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+56,13212,28.5,7,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,6577,6.0,5,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,8392,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,4558,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,4031,6.0,2,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,7969,28.0,5,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+45,2654,8.0,2,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,16555,28.5,5,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+42,4556,19.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,6091,11.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+60,16581,28.5,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+46,4810,19.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,4523,7.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,3202,6.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,2351,3.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,1702,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,16581,21.0,18,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+26,2886,3.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,2097,9.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,11935,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2546,6.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+19,2564,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,8412,10.0,9,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+57,14118,28.5,1,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+50,16581,28.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,2564,12.0,11,6.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+60,10266,22.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+47,5070,20.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,16581,26.0,3,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,4230,6.0,5,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+54,3780,19.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2768,14.0,7,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,9071,15.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,10648,13.0,13,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,13610,15.0,7,7.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,3408,8.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,2983,4.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,7632,10.0,8,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,9824,12.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,9950,11.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,2093,8.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,9980,10.0,10,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+22,3894,4.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,4051,14.0,9,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+55,16581,28.5,10,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,6230,16.0,14,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,4717,15.0,11,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,13237,22.0,18,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,3755,8.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,6582,10.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,7406,10.0,10,5.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+45,4805,9.0,8,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2741,8.0,7,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,4262,8.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,16184,10.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,11557,10.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+18,1878,0.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,10932,20.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,6811,10.0,8,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,4306,8.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,4859,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,5337,10.0,10,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2340,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,7491,12.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,10527,28.0,2,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,16581,22.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+37,8834,9.0,9,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+52,5577,18.0,10,6.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,4707,6.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,2400,3.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,9824,18.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,6447,8.0,6,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,16581,28.5,18,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+24,2725,6.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,6272,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,2127,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,28.5,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+25,2096,7.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,2886,6.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,2033,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,3622,6.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,4233,9.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,3681,9.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,5460,13.0,7,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2187,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,9602,17.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+20,2836,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,4089,10.0,10,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,16581,21.0,1,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,2619,8.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,5679,10.0,8,4.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+48,15402,21.0,3,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,5985,10.0,2,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2579,8.0,8,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,3041,5.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+21,3447,3.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,16581,26.0,2,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+22,2773,3.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,7104,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,6322,6.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,2083,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,8381,18.0,14,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,2691,10.0,10,7.5,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,4286,5.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2659,3.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,9434,10.0,10,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,5561,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,6646,17.0,17,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,7725,15.0,13,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+54,10725,16.0,9,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,8847,13.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,2045,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+20,1009,1.0,1,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,3348,10.0,10,7.5,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,1281,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+23,2819,5.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,4851,4.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,4028,8.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2720,10.0,10,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,8120,12.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,4647,6.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,4680,4.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,3221,20.0,18,3.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,8621,9.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,4577,4.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,4553,20.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,5396,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,6796,18.0,4,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,7625,10.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,7412,9.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,11159,10.0,7,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+47,4960,20.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,10475,20.0,18,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+53,14814,28.5,5,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,16581,23.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+60,5405,10.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,8793,9.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,16581,22.0,18,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+50,3875,4.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2216,10.0,7,3.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+36,11713,10.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,7861,10.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+44,3708,9.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,13770,28.0,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,5304,10.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2642,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,2759,7.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,6804,7.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,6142,10.0,5,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+23,2500,5.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,6389,12.0,8,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+56,11103,28.5,10,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,2342,5.0,4,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,6811,9.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2297,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,2450,19.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5093,16.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,5309,10.0,10,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,3057,6.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,5121,7.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,16581,28.5,18,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,2686,10.0,10,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+25,6180,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,6632,9.0,8,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+23,3505,2.0,2,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,6397,8.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,6274,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,16581,24.0,5,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,7587,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,4258,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,4364,5.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,4335,11.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,5326,6.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,3280,10.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+54,5485,9.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,4342,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,2782,6.0,5,4.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,5980,17.0,15,4.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,4381,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,2572,3.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,3833,7.0,2,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,4244,8.0,8,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,6500,6.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,16581,24.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+23,1601,1.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+24,2694,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,3149,9.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,28.5,4,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,2319,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,11691,14.0,13,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,5324,6.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,16581,26.0,18,3.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,5228,10.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2700,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+58,16581,28.5,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,2506,7.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,6062,8.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+28,4382,5.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,2143,8.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,6162,14.0,14,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,5094,10.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,6877,12.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+45,2274,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,4434,10.0,9,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,6288,13.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2553,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,7654,9.0,9,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+55,5160,12.0,9,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+43,16581,22.0,4,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+27,12808,9.0,9,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,10221,17.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,4779,8.0,8,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,3737,4.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2366,8.0,8,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,1706,0.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,16307,28.5,18,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,5933,10.0,5,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,3424,6.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,4037,9.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,2559,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,6201,18.0,18,4.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,4403,8.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,3761,10.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,10934,28.5,5,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+45,10761,18.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,5175,9.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,13826,28.5,9,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+37,6334,9.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,4936,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+22,4775,4.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,2818,10.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,2515,8.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+36,2342,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,4194,5.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,10685,17.0,17,5.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,2022,10.0,10,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,2314,4.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,4256,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,3580,7.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,3162,6.0,5,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,6524,10.0,10,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,2899,3.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,5231,17.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,2356,8.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,2800,5.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+53,11836,28.0,2,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,10903,16.0,13,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+37,2973,10.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,14275,28.5,12,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+43,5562,12.0,5,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,4537,8.0,7,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,7642,10.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+50,16581,28.5,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,5204,13.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,2277,7.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,2795,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,2532,8.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,2559,8.0,8,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+28,4908,4.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+58,2380,3.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,4765,4.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+20,2044,2.0,2,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+21,2693,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,6586,17.0,16,4.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+47,3294,3.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+22,4171,4.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+41,2778,10.0,7,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+28,2377,6.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,2404,8.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,2318,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2008,1.0,1,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,6244,10.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,2799,6.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+58,10552,24.0,6,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,2329,13.0,7,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,4014,10.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+49,7403,28.5,18,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+48,2259,13.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,6932,9.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,4678,8.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,13582,15.0,15,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,2332,5.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,2413,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,9705,11.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,4294,7.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,4721,20.0,18,2.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,2519,16.0,11,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+19,2121,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+20,2973,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,5855,10.0,9,7.5,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,3617,3.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,6725,8.0,8,6.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,10325,16.0,16,3.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,6949,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,10609,17.0,14,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+45,4447,9.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2157,3.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,4601,5.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,16581,26.0,9,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+58,2479,7.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,14852,22.0,17,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,7264,10.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,5666,6.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,7823,12.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,7880,9.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,13194,22.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+47,5067,20.0,18,2.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,5079,12.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,2321,4.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,16581,10.0,10,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,2404,3.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,3452,5.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,2270,8.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,28.5,5,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,5488,6.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+41,16581,21.0,18,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+27,2811,4.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,3633,9.0,9,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+47,4163,9.0,9,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,2132,7.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+50,13973,22.0,12,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,2684,3.0,2,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,10845,13.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,4377,5.0,4,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,3743,5.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,4148,4.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+18,1051,0.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+54,10739,22.0,10,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,10388,16.0,16,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,11416,9.0,8,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+20,2600,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,2422,4.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,5472,8.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+22,2451,4.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,4240,19.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,10999,27.0,15,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,5003,8.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,12742,21.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+27,4227,4.0,3,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,3917,3.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,16581,21.0,1,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+50,2380,8.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+59,13726,28.5,5,4.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+37,4777,15.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,6385,17.0,8,6.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,16581,21.0,18,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,6861,19.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,4969,7.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,16581,28.5,18,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,13320,23.0,12,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+50,6347,19.0,18,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,2743,18.0,17,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,10880,21.0,18,2.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,2342,3.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,16581,26.0,9,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,4025,10.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,9725,16.0,15,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+59,11904,14.0,6,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+45,2177,6.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,7525,28.5,15,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,4834,9.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2042,6.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,2220,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+28,1052,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,2821,8.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,28.5,8,7.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+37,4107,8.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,8396,8.0,7,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2007,5.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,16581,23.0,2,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+54,10686,13.0,9,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+56,2942,18.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,8858,15.0,14,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+55,16581,28.5,9,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+43,10798,18.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+20,2323,2.0,2,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+21,1416,1.0,1,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,4615,19.0,16,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+51,2461,18.0,10,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+28,8722,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,3955,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,9957,7.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,3376,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,8823,20.0,18,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,10322,14.0,11,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+27,4621,3.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,10976,23.0,3,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,3660,10.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,10482,24.0,18,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,7119,9.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,9582,9.0,8,4.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,4508,14.0,13,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2207,4.0,4,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,7756,7.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,6694,8.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+25,3691,7.0,7,5.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,2377,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,2313,5.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,16581,23.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,2596,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,4728,5.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,4302,4.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2979,6.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,16581,27.0,5,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+45,5593,15.0,15,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+52,10445,18.0,8,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,8740,9.0,8,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,2514,11.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,7655,10.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,16581,23.0,12,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,7351,10.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,10820,18.0,8,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,12169,21.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,16581,21.0,18,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+21,2070,2.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+39,6782,9.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,7779,18.0,11,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,2791,3.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,3201,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,4968,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,13120,22.0,9,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,4033,5.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,3291,8.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,4272,16.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,5056,10.0,10,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,2844,7.0,7,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2703,3.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+18,1904,0.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,8224,6.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+41,4766,6.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,2610,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,5731,9.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2539,4.0,4,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,5714,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,4323,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,7336,11.0,11,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,13499,20.0,18,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+42,13758,22.0,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+42,5155,9.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,2258,10.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,3597,6.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2515,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,4420,8.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,6578,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,4422,16.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,10274,15.0,7,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,5343,14.0,13,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,2376,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,5346,7.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,2827,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+56,16581,28.0,5,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,3131,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+19,2552,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,4477,7.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,6474,14.0,14,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+20,3033,2.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,2936,6.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+53,16581,26.0,7,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,2168,6.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+22,2853,1.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+46,16581,28.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,2290,6.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,3600,5.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,2107,5.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,4115,8.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,4327,5.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,28.5,2,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,3196,6.0,6,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,16581,25.0,4,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,8966,15.0,7,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+24,2210,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,4539,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,2741,7.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,3491,10.0,10,7.5,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,4541,20.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+20,2678,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,7379,12.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,6272,10.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+60,5220,12.0,11,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,2743,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,4998,10.0,8,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+36,10252,17.0,7,7.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,2781,15.0,14,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,6852,7.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,4950,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,3579,12.0,11,5.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,13191,20.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,10377,16.0,13,4.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+27,2235,9.0,9,6.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+54,10502,28.5,5,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,2011,10.0,10,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+19,1859,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,3760,3.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+54,16581,28.5,10,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,6833,6.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,6812,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+59,5171,13.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,16581,25.0,8,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+49,16581,23.0,1,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,3692,12.0,11,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,2559,7.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2517,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,6623,6.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+48,16581,25.0,1,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,16124,9.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2585,2.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,16581,26.0,18,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,8380,10.0,9,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+19,2994,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+23,1223,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,1118,1.0,1,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,2875,8.0,8,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+45,16581,26.0,18,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+55,13577,28.5,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+21,2625,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,16581,26.0,11,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,4538,4.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+51,16581,28.5,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+59,10512,25.0,9,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,4444,15.0,11,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2154,5.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+44,16581,26.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,4490,14.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,3506,4.0,3,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,2372,18.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,10231,23.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,5410,18.0,16,5.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,7978,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,3867,2.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+51,2838,8.0,7,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,4695,10.0,8,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,3339,10.0,7,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+28,2080,5.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,2096,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,6209,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,16581,22.0,0,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,16581,21.0,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+58,2372,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,4883,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,3904,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,4627,10.0,9,6.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,7094,10.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,3423,10.0,7,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,6674,10.0,9,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,25.0,3,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,9094,9.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+52,8446,10.0,8,7.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,11916,9.0,9,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+39,4534,9.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,9852,10.0,10,7.5,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+41,6151,19.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,2302,3.0,3,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+44,2362,10.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,16581,21.0,18,2.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+55,16581,23.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+56,16581,28.5,7,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,3544,6.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,8500,10.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,4661,9.0,9,7.5,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,4103,10.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,4249,9.0,9,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+51,14026,28.5,18,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,6893,11.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,6125,10.0,10,7.5,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,3669,7.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+58,10008,28.5,10,5.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,2387,7.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,4639,17.0,15,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+48,7898,11.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2534,5.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,13142,28.5,5,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+18,1611,0.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5363,10.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,5071,8.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,13695,24.0,18,3.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+56,13402,28.5,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,2029,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,6377,15.0,12,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,5429,10.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,2785,3.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,4614,5.0,4,3.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,2610,4.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,6687,14.0,14,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,4724,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,6179,10.0,10,6.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+39,6120,8.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+51,10596,14.0,4,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,5467,12.0,6,3.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,2996,8.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,9998,8.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,4078,4.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+39,10920,13.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,6232,6.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+52,13247,24.0,5,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+43,4081,20.0,18,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+27,5769,6.0,6,4.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,2394,8.0,8,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,3904,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,16581,21.0,18,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+52,2950,12.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,3629,8.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,9362,10.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,3229,7.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,3578,8.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,7988,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,4284,20.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,7553,9.0,8,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+54,16581,28.5,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+58,16581,28.5,9,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+55,14732,28.5,7,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,9278,15.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,1359,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,4779,8.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,16422,9.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2996,10.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,1261,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2099,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,5810,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,5647,11.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,3420,17.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,4400,6.0,3,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,3500,7.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+56,2066,5.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,16581,26.0,18,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+24,4162,5.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,9204,7.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,3294,7.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,2127,7.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,3975,11.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,10793,13.0,13,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+46,10096,28.0,7,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,3646,11.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,7446,10.0,10,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,10851,24.0,7,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,2109,8.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,3722,7.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+45,9380,10.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+48,5486,15.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2742,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,13757,16.0,9,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,8463,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,3162,7.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,16581,28.5,9,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+49,6651,20.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,2345,8.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,3420,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,4373,5.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,4759,15.0,13,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,5301,4.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,3673,12.0,12,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,4768,11.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,1274,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+57,4900,13.0,12,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+49,10466,28.5,8,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,16581,16.0,14,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,2909,5.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,5765,7.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,4599,16.0,15,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,2404,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,3172,4.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+24,2033,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,10209,16.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,8620,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,2064,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,4035,4.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,3838,8.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,4591,11.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+28,2561,8.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,1563,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,4898,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,4789,10.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,3180,4.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,6549,8.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,6388,14.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,11244,10.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+54,16032,26.0,14,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,2362,11.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,16328,24.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,8376,9.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,16581,23.0,13,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,8606,11.0,11,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+23,2272,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,2018,15.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,7083,10.0,10,7.5,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,4084,7.0,7,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,14411,28.5,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,2308,12.0,11,5.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,4841,4.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,4285,10.0,10,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,9715,9.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,4320,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,2132,8.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,10124,24.0,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,5473,9.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,5207,15.0,15,5.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,16437,21.0,18,7.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+24,2296,2.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,4069,8.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+45,7441,10.0,10,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,2430,6.0,5,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,5878,12.0,7,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,2644,7.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+48,6439,18.0,8,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,2451,5.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,6392,8.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,9714,10.0,10,6.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,6077,10.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,2450,3.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,9250,9.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,2074,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+53,10169,28.5,18,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,4855,7.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,4087,9.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,2367,10.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2972,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,16581,28.5,18,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,5484,9.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2061,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,9924,10.0,9,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+38,4198,8.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,6815,15.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,4723,10.0,10,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,6142,10.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+39,8237,11.0,7,7.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,8853,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,16581,27.0,1,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+23,2073,4.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,5562,9.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,16581,24.0,1,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,3407,10.0,10,6.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,5063,8.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,4639,5.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,4876,8.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,2690,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,16581,27.0,18,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,2408,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+22,2814,4.0,4,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+50,11245,28.5,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,3312,6.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,16581,23.0,18,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,2141,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,5769,10.0,10,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+45,4385,10.0,10,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,5332,10.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,4663,7.0,3,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,4724,9.0,9,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,3211,10.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,5377,10.0,7,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,4066,7.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5208,16.0,16,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,4877,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+21,3117,3.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+18,1569,0.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+47,16581,27.0,5,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,3069,11.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,10435,18.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,4148,15.0,14,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,5768,9.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,5042,10.0,9,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,5770,10.0,10,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,7756,10.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,10306,15.0,13,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+37,3936,8.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,7945,18.0,4,3.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+44,5743,14.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+48,15202,23.0,2,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,5440,7.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+24,3760,6.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,3517,5.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2580,6.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,2166,10.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,5869,8.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,8008,9.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,5206,7.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,5295,7.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,16413,27.0,4,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+50,13269,19.0,14,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+20,2783,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,5433,11.0,11,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,2013,15.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,13966,28.5,15,2.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,4374,4.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,6842,13.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+54,16581,28.5,10,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+43,16581,14.0,14,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,4581,13.0,11,6.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,4735,19.0,13,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,4187,10.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,5505,6.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,5470,10.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,5476,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,2587,17.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,2440,4.0,4,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,15972,28.5,3,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+49,15379,23.0,8,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,7082,21.0,2,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+20,2728,2.0,2,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,5368,7.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+36,5347,10.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,3195,8.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+23,3989,5.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,3306,7.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+53,7005,11.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,2655,19.0,9,7.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,1393,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2570,7.0,7,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,3537,8.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,3986,15.0,15,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+60,10883,19.0,1,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,2028,14.0,14,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,9525,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2929,10.0,10,7.5,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+23,2275,3.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+44,7879,9.0,8,6.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,4930,6.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,7847,10.0,10,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+24,4401,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,9241,10.0,10,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,2974,9.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,4502,17.0,13,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+45,10748,25.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+24,1555,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,12936,25.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+26,2305,3.0,3,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,16581,21.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,3433,10.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,3477,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,6430,10.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,6516,18.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+24,3907,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,5562,19.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,6883,17.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,2862,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,4978,4.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,10368,13.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+36,6134,16.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,6735,10.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+23,3295,3.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,5238,9.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,6472,9.0,9,5.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,9610,10.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,16581,21.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+45,9756,9.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,4968,10.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+24,2145,3.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,2180,6.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,8346,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,3445,6.0,6,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2760,2.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,6294,10.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+30,7140,12.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2932,6.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,5147,13.0,11,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,4507,8.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,8564,11.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,2468,9.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,8161,10.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2109,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,5294,10.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,2718,12.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,5811,15.0,1,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,2437,6.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,2766,7.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,16581,28.5,1,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,3055,11.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,2289,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,4001,15.0,15,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+53,12965,27.0,3,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+43,3539,10.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,6029,6.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+21,2679,1.0,1,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,3702,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+22,2398,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,5468,13.0,12,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+51,13116,15.0,2,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+37,4189,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,16581,24.0,2,2.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+36,8321,15.0,12,5.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,2342,6.0,5,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+37,4071,19.0,10,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5813,10.0,10,7.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+33,3143,14.0,10,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2044,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,13464,9.0,4,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,7991,6.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,3377,7.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,5538,10.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5762,15.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,2592,13.0,11,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,5346,11.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,4213,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,4127,7.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,2438,7.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,6870,11.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,10447,23.0,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+30,9667,9.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2148,6.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+46,8926,13.0,9,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,6513,12.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,6799,10.0,10,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+58,16291,28.5,16,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,2705,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,10333,28.0,18,7.5,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,4448,15.0,7,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+54,6854,14.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,9637,9.0,3,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,3591,3.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,5405,20.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+26,4684,5.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+58,15787,23.0,2,2.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+18,1514,0.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,2956,2.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2335,4.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+45,5154,10.0,8,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,6962,15.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+43,5675,7.0,7,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2379,6.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,3812,11.0,11,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,4648,4.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,2936,10.0,6,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,2105,7.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+46,8578,12.0,9,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,2706,3.0,3,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,6384,11.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,3968,8.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,9907,7.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+46,13225,25.0,18,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+27,3540,9.0,9,5.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,2804,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,16581,21.0,16,6.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+48,16581,28.5,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,2439,1.0,1,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+46,7314,14.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,4774,8.0,7,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,3902,7.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+55,2662,19.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2856,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,1081,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+22,2472,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+36,5673,10.0,10,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,4197,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,9713,9.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,2062,11.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+37,4284,16.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+35,4788,4.0,3,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+45,5906,10.0,9,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,3886,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,16581,22.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+26,2933,1.0,1,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,6500,9.0,8,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+48,16581,24.0,18,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+44,5033,10.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,2307,5.0,5,3.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+56,2587,5.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,5507,12.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+41,4393,14.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,13348,18.0,13,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,6583,8.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+34,8103,9.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+31,3978,4.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2544,8.0,7,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,5399,12.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,5487,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,6834,7.0,7,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,1091,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,5736,10.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,2226,6.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,5747,16.0,15,6.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+28,9854,6.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+47,5467,16.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+56,5380,6.0,0,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,5151,10.0,10,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,2133,20.0,18,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+58,16581,28.5,1,0.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,2432,8.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,4771,10.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+49,16581,28.0,5,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+42,5087,14.0,0,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,2863,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5561,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2144,5.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,3065,4.0,4,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+36,2810,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,9888,14.0,14,2.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,8628,9.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2867,8.0,7,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,5373,6.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,6667,9.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,5003,10.0,10,7.5,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+28,2367,6.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,2858,20.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5204,10.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+27,4105,7.0,7,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,9679,8.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+31,5617,10.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+53,10448,15.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+54,2897,9.0,4,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,5968,9.0,9,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+43,7510,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,2991,7.0,6,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+55,16581,28.5,10,1.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,1129,1.0,1,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+39,13341,21.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+42,4332,20.0,18,3.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,11031,13.0,11,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+54,4440,9.0,5,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+24,4617,4.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+23,2647,5.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,6323,10.0,10,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+40,5677,15.0,11,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+25,2187,6.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+30,3748,12.0,12,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+25,3977,7.0,2,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+47,8633,25.0,17,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+33,2008,1.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,4440,16.0,15,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,3067,3.0,2,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,5321,10.0,8,7.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+42,5410,9.0,4,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+41,2782,12.0,5,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+47,11957,14.0,13,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+35,2660,5.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+22,3375,4.0,3,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5098,10.0,10,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+33,4878,10.0,9,7.5,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+32,2837,6.0,6,4.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,2406,8.0,1,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,2269,3.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,4108,18.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+38,13206,20.0,18,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+32,10422,14.0,14,5.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+37,13744,16.0,16,6.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+25,4907,6.0,5,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+52,3482,16.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+44,2436,6.0,4,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+21,2380,2.0,2,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+39,16581,21.0,6,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+23,1790,1.0,1,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,7644,10.0,9,3.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,5131,18.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+56,6306,13.0,13,1.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+29,4787,4.0,2,2.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+42,16581,24.0,18,4.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+56,2339,14.0,10,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,13570,21.0,18,0.0,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+34,6712,8.0,8,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,5406,15.0,15,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+41,8938,14.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+32,2439,4.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,8837,9.0,9,1.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+38,5343,10.0,10,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,6728,12.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,6652,8.0,6,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+45,4850,8.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+40,2809,8.0,2,2.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,5689,10.0,10,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+40,2001,20.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+35,2977,4.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+29,4025,10.0,4,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+29,3785,5.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+50,10854,20.0,3,2.0,1,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+39,12031,21.0,18,7.5,0,1,Karyawan senior berpengalaman dengan pendapatan tinggi
+31,9936,10.0,9,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+26,2966,5.0,4,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+36,2571,17.0,5,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+39,9991,9.0,7,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+27,6142,6.0,6,0.0,1,2,Karyawan masa kerja awal-menengah dengan beban lembur
+49,5390,17.0,9,0.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
+34,4404,6.0,4,1.0,0,0,Karyawan masa kerja awal-menengah tanpa lembur
