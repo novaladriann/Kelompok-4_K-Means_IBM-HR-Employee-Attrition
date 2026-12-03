@@ -1,0 +1,115 @@
+{
+  "k": 3,
+  "silhouette": 0.3092,
+  "davies_bouldin": 1.2465,
+  "ari_rata_rata": 1.0,
+  "jumlah_baris": 1470,
+  "jumlah_anggota": {
+    "0": 801,
+    "1": 343,
+    "2": 326
+  },
+  "asal_keputusan": "Bagian 5 kelompok",
+  "himpunan_fitur": "B",
+  "versi_sklearn": "1.6.1",
+  "nama_segmen": {
+    "0": "Karyawan masa kerja awal-menengah tanpa lembur",
+    "1": "Karyawan senior berpengalaman dengan pendapatan tinggi",
+    "2": "Karyawan masa kerja awal-menengah dengan beban lembur"
+  },
+  "profil_relatif": {
+    "0": {
+      "Age": -0.3,
+      "MonthlyIncome": -0.42,
+      "TotalWorkingYears": -0.43,
+      "YearsAtCompany": -0.32,
+      "YearsSinceLastPromotion": -0.28,
+      "OverTime_Yes": -0.63
+    },
+    "1": {
+      "Age": 0.93,
+      "MonthlyIncome": 1.34,
+      "TotalWorkingYears": 1.39,
+      "YearsAtCompany": 1.09,
+      "YearsSinceLastPromotion": 0.88,
+      "OverTime_Yes": -0.05
+    },
+    "2": {
+      "Age": -0.24,
+      "MonthlyIncome": -0.37,
+      "TotalWorkingYears": -0.4,
+      "YearsAtCompany": -0.37,
+      "YearsSinceLastPromotion": -0.24,
+      "OverTime_Yes": 1.59
+    }
+  },
+  "masukan": [
+    {
+      "kolom": "Age",
+      "label": "Usia karyawan",
+      "satuan": "tahun",
+      "min": 18.0,
+      "maks": 60.0,
+      "awal": 36.0,
+      "rata": 36.923809523809524,
+      "sd": 9.135373489136734
+    },
+    {
+      "kolom": "MonthlyIncome",
+      "label": "Pendapatan bulanan",
+      "satuan": "USD",
+      "min": 1009.0,
+      "maks": 16581.0,
+      "awal": 4919.0,
+      "rata": 6361.891836734694,
+      "sd": 4353.3454697079
+    },
+    {
+      "kolom": "TotalWorkingYears",
+      "label": "Total pengalaman kerja",
+      "satuan": "tahun",
+      "min": 0.0,
+      "maks": 28.5,
+      "awal": 10.0,
+      "rata": 11.103061224489796,
+      "sd": 7.303828188789866
+    },
+    {
+      "kolom": "YearsAtCompany",
+      "label": "Lama bekerja di perusahaan",
+      "satuan": "tahun",
+      "min": 0.0,
+      "maks": 18.0,
+      "awal": 5.0,
+      "rata": 6.617687074829932,
+      "sd": 4.989788083320055
+    },
+    {
+      "kolom": "YearsSinceLastPromotion",
+      "label": "Lama sejak promosi terakhir",
+      "satuan": "tahun",
+      "min": 0.0,
+      "maks": 7.5,
+      "awal": 1.0,
+      "rata": 1.9227891156462584,
+      "sd": 2.478221897736753
+    },
+    {
+      "kolom": "OverTime_Yes",
+      "label": "Status kerja lembur",
+      "satuan": "0 = Tidak, 1 = Ya",
+      "min": 0.0,
+      "maks": 1.0,
+      "awal": 0.0,
+      "rata": 0.2829931972789116,
+      "sd": 0.45060645159817936
+    }
+  ],
+  "keterbatasan": "Model ini dibuat untuk latihan metode klastering K-Means pada dataset sintetis IBM HR (6 fitur Himpunan B), bukan untuk keputusan HR nyata. Keluarannya adalah segmen profil berdasarkan kemiripan pola, bukan prediksi attrition, bukan skor kinerja, dan bukan penilaian kelayakan karyawan.",
+  "tindakan_disarankan": {
+    "0": "Fokuskan pada program pelatihan keterampilan, pemetaan jalur karier bertahap, serta peninjauan berkala skala kompensasi agar perkembangan masa kerja tetap terarah.",
+    "1": "Tinjau jalur promosi dan jenjang tanggung jawab (mengingat jeda promosi terakhir cenderung panjang), serta libatkan dalam program mentoring bagi karyawan masa kerja awal.",
+    "2": "Evaluasi distribusi beban kerja dan jam lembur secara berkala, tinjau kesesuaian kompensasi lembur, serta sediakan skema penyesuaian jam kerja untuk mencegah kelelahan kerja."
+  },
+  "nama_diisi_manual": true
+}
