@@ -57,7 +57,7 @@
     {
       "kolom": "MonthlyIncome",
       "label": "Pendapatan bulanan",
-      "satuan": "USD",
+      "satuan": "satuan moneter dataset",
       "min": 1009.0,
       "maks": 16581.0,
       "awal": 4919.0,
@@ -96,8 +96,8 @@
     },
     {
       "kolom": "OverTime_Yes",
-      "label": "Status kerja lembur",
-      "satuan": "0 = Tidak, 1 = Ya",
+      "label": "Status lembur (0=Tidak, 1=Ya)",
+      "satuan": "0 atau 1",
       "min": 0.0,
       "maks": 1.0,
       "awal": 0.0,
@@ -105,11 +105,11 @@
       "sd": 0.45060645159817936
     }
   ],
-  "keterbatasan": "Model ini dibuat untuk latihan metode klastering K-Means pada dataset sintetis IBM HR (6 fitur Himpunan B), bukan untuk keputusan HR nyata. Keluarannya adalah segmen profil berdasarkan kemiripan pola, bukan prediksi attrition, bukan skor kinerja, dan bukan penilaian kelayakan karyawan.",
+  "keterbatasan": "Model ini dibuat untuk latihan metode klastering K-Means pada dataset sintetis IBM HR (6 fitur, Himpunan B), bukan untuk keputusan HR nyata. Keluarannya adalah segmen profil berdasarkan kemiripan pola, bukan prediksi attrition, bukan skor kinerja, dan bukan penilaian kelayakan karyawan.",
   "tindakan_disarankan": {
-    "0": "Fokuskan pada program pelatihan keterampilan, pemetaan jalur karier bertahap, serta peninjauan berkala skala kompensasi agar perkembangan masa kerja tetap terarah.",
+    "0": "Karyawan tanpa lembur dengan masa kerja dan pendapatan di bawah rata-rata: fokuskan pada program pelatihan keterampilan, pemetaan jalur karier bertahap, serta peninjauan berkala skala kompensasi agar perkembangan masa kerja tetap terarah.",
     "1": "Tinjau jalur promosi dan jenjang tanggung jawab (mengingat jeda promosi terakhir cenderung panjang), serta libatkan dalam program mentoring bagi karyawan masa kerja awal.",
-    "2": "Evaluasi distribusi beban kerja dan jam lembur secara berkala, tinjau kesesuaian kompensasi lembur, serta sediakan skema penyesuaian jam kerja untuk mencegah kelelahan kerja."
+    "2": "Seluruh anggota segmen ini bekerja lembur: evaluasi distribusi beban kerja dan jam lembur secara berkala, tinjau kesesuaian kompensasi lembur, serta sediakan skema penyesuaian jam kerja untuk menjaga keseimbangan beban kerja."
   },
   "nama_diisi_manual": true
 }
