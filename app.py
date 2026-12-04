@@ -134,7 +134,7 @@ if kirim:
             'Simpangan': ciri.to_numpy().round(2),
             'Arah': ['di atas rata-rata' if v > 0 else 'di bawah rata-rata'
                      for v in ciri],
-        }), hide_index=True, use_container_width=True)
+        }), hide_index=True)
 
     with kanan:
         st.subheader('Posisi nilai yang Anda isi')
@@ -150,7 +150,7 @@ if kirim:
         pos = pd.DataFrame(posisi)
         pos = pos.reindex(pos['Simpangan'].abs().sort_values(
             ascending=False).index).head(6)
-        st.dataframe(pos, hide_index=True, use_container_width=True)
+        st.dataframe(pos, hide_index=True)
 
     st.subheader('Perbandingan seluruh segmen')
     st.caption('Nilai dalam satuan simpangan baku. Kolom yang sedang terpilih ditandai pada judulnya.')
@@ -158,7 +158,7 @@ if kirim:
     tampil.index = [MASUKAN[f]['label'] for f in tampil.index]
     tampil.columns = [f'Segmen {c}' + (' (terpilih)' if int(c) == klaster else '')
                       for c in tampil.columns]
-    st.dataframe(tampil, use_container_width=True)
+    st.dataframe(tampil)
 
     for nomor, nm in NAMA.items():
         jml = info['jumlah_anggota'][nomor]
