@@ -1,4 +1,4 @@
-"""alat.py -- fungsi bersama ketiga varian (Kelompok 4 - IBM HR). Jangan diubah sendiri-sendiri."""
+"""alat.py -- fungsi bersama ketiga varian. Jangan diubah sendiri-sendiri."""
 from __future__ import annotations
 
 import json
@@ -12,6 +12,7 @@ from sklearn.metrics import (calinski_harabasz_score,
 from sklearn.preprocessing import StandardScaler
 
 SEED = 42
+ID_COL = 'EmployeeNumber'
 RENTANG_K = range(2, 11)
 BERKAS_BERSIH = 'data/data_bersih.csv'
 FOLDER_HASIL = 'data/hasil_varian'
@@ -20,17 +21,17 @@ FOLDER_HASIL = 'data/hasil_varian'
 # masukan harus punya label dan satuan yang dipahami orang luar).
 LABEL = {
     'Age': ('Usia karyawan', 'tahun'),
-    'MonthlyIncome': ('Pendapatan bulanan', 'USD'),
+    'MonthlyIncome': ('Pendapatan bulanan', 'satuan moneter dataset'),
     'TotalWorkingYears': ('Total pengalaman kerja', 'tahun'),
     'YearsAtCompany': ('Lama bekerja di perusahaan', 'tahun'),
     'YearsSinceLastPromotion': ('Lama sejak promosi terakhir', 'tahun'),
-    'OverTime_Yes': ('Status kerja lembur', '0 = Tidak, 1 = Ya'),
-    'DistanceFromHome': ('Jarak rumah ke kantor', 'mil'),
-    'NumCompaniesWorked': ('Jumlah perusahaan sebelumnya', 'perusahaan'),
-    'EnvironmentSatisfaction': ('Kepuasan lingkungan kerja', 'skala 1-4'),
-    'JobInvolvement': ('Keterlibatan kerja', 'skala 1-4'),
-    'JobSatisfaction': ('Kepuasan kerja', 'skala 1-4'),
-    'WorkLifeBalance': ('Keseimbangan kerja-hidup', 'skala 1-4'),
+    'NumCompaniesWorked': ('Jumlah perusahaan tempat bekerja', 'perusahaan'),
+    'DistanceFromHome': ('Jarak rumah ke kantor', 'satuan jarak dataset'),
+    'JobSatisfaction': ('Kepuasan kerja', 'skor 1-4'),
+    'EnvironmentSatisfaction': ('Kepuasan lingkungan kerja', 'skor 1-4'),
+    'WorkLifeBalance': ('Keseimbangan kerja-kehidupan', 'skor 1-4'),
+    'JobInvolvement': ('Keterlibatan kerja', 'skor 1-4'),
+    'OverTime_Yes': ('Status lembur (0=Tidak, 1=Ya)', '0 atau 1'),
 }
 
 
@@ -41,8 +42,8 @@ def label_satuan(kolom: str) -> tuple[str, str]:
 def muat_bersih(fitur: list[str] | None = None) -> pd.DataFrame:
     """Membaca data bersih kelompok. Kolom identitas selalu dibuang."""
     df = pd.read_csv(BERKAS_BERSIH)
-    # Hanya kolom numerik yang menjadi fitur pembentuk klaster.
-    # Kolom identitas seperti EmployeeNumber (format teks EMP_*) otomatis dilewati.
+    # Pengaman ganda: buang kolom identitas secara eksplisit meskipun bertipe numerik.
+    df = df.drop(columns=[ID_COL], errors='ignore')
     df = df.select_dtypes(include='number')
     return df[fitur] if fitur else df
 
