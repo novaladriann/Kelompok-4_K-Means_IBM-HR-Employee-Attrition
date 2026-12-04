@@ -129,6 +129,15 @@ Kelompok-4_K-Means_IBM-HR-Employee-Attrition/
 ├── requirements.txt                     # [P14] Daftar pustaka (scikit-learn==1.6.1)
 ├── alat.py                              # [P14] Salinan modul bersama (identik dengan versi P12)
 ├── README.md
+├── .streamlit/                          # Konfigurasi tema antarmuka Streamlit
+│   └── config.toml                      #   Pengaturan tema warna dan font aplikasi
+├── assets/                              # Aset tampilan dan ilustrasi aplikasi web
+│   ├── style.css                        #   Stylesheet kustom antarmuka aplikasi
+│   └── illustrations/                   #   Ilustrasi lokal header dan profil segmen
+│       ├── hero_segmentation.svg        #     Ilustrasi header segmentasi K-Means
+│       ├── segmen_0.webp                #     Ilustrasi profil Segmen 0
+│       ├── segmen_1.webp                #     Ilustrasi profil Segmen 1
+│       └── segmen_2.webp                #     Ilustrasi profil Segmen 2
 ├── model/                               # [P14] Model final
 │   ├── model.pkl                        #   Model K-Means terlatih
 │   ├── scaler.pkl                       #   StandardScaler terlatih
