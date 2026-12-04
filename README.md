@@ -5,7 +5,7 @@
 **Kelas:** 5B  
 **Paket Dataset:** 5B-4 — IBM HR Employee Attrition  
 **Metode:** Klastering (K-Means)  
-**Tautan Aplikasi Web:** *(Belum tersedia — dijadwalkan pada Pertemuan 14–15)*
+**Tautan Aplikasi Web:** [https://kmeans-ibmhr-kelompok4.streamlit.app](https://kmeans-ibmhr-kelompok4.streamlit.app)
 
 ---
 
@@ -27,6 +27,7 @@ Seluruh anggota mengerjakan tahap penyiapan data (Pertemuan 12), perbandingan kr
 | Faqih Huddin SM. | 2488010061 | Varian 2 — Validasi k | **Silhouette Score** untuk k = 2 sampai 10 beserta diagram silhouette per sampel | `Pertemuan_13_Varian_Opsi_B/P13_Anggota_2_Varian_Silhouette.ipynb` |
 | Irfan Mubarok | 2488010075 | Varian 3 — Validasi k | **Davies-Bouldin Index** untuk k = 2 sampai 10 dengan pemeriksa silang Calinski-Harabasz | `Pertemuan_13_Varian_Opsi_B/P13_Anggota_3_Varian_Davies_Bouldin.ipynb` |
 | Kelompok 4 | - | Bagian 5 — Evaluasi & Fitur | Perbandingan tiga kriteria penentuan k dan pemilihan himpunan fitur final | `Pertemuan_13_Varian_Opsi_B/P13_Kelompok_Perbandingan_dan_Fitur.ipynb` |
+| Kelompok 4 | - | Bagian 6–7 — Model Final & Aplikasi Web | Penyimpanan model (`joblib`), penamaan segmen, aplikasi Streamlit, dan publikasi | `Pertemuan_14_Aplikasi_Web/Pertemuan_14_Aplikasi_Web_Kelompok4.ipynb` |
 
 ---
 
@@ -106,7 +107,17 @@ Ketiga varian memakai himpunan fitur dan penskalaan yang sama, sehingga yang dib
 
 **4. Konsekuensi yang dikorbankan.** Memilih `k = 3` dengan Himpunan Fitur B membawa dua pengorbanan utama. Dari sisi evaluasi pada himpunan 12 fitur awal, kelompok melepaskan pilihan otomatis dua kriteria (`k = 2`) yang secara matematis memiliki Silhouette lebih tinggi (0,2003 dibanding 0,1274 pada `k = 3`) dan Davies-Bouldin lebih rendah (2,0103 dibanding 2,2982) demi memperoleh pembeda segmen yang lebih berguna untuk tindakan HR. Dari sisi fitur dan aplikasi web, pembuangan enam fitur datar membuat aplikasi tidak lagi menangkap dimensi persepsi kepuasan (kerja, lingkungan, keseimbangan kerja-hidup, keterlibatan), jarak rumah ke kantor, maupun riwayat jumlah perusahaan sebelumnya, sehingga penentuan segmen karyawan sepenuhnya bergantung pada usia, kompensasi, masa kerja/promosi, dan status lembur.
 
+### Model Final dan Tafsiran Segmen (Pertemuan 14)
 
+Pada tahap final, model dilatih kembali menggunakan Himpunan Fitur B (6 fitur: `Age`, `MonthlyIncome`, `TotalWorkingYears`, `YearsAtCompany`, `YearsSinceLastPromotion`, dan `OverTime_Yes`) dengan `k = 3`, `StandardScaler`, serta `KMeans` (`SEED = 42`, `n_init = 20`). Hasil evaluasi tetap konsisten dengan Bagian 5, yaitu Silhouette Score sebesar 0,3092, Davies-Bouldin Index sebesar 1,2465, serta stabilitas penuh terhadap variasi seed (rata-rata ARI = 1,000 pada empat seed uji). Artefak model disimpan melalui `joblib` ke `model/model.pkl`, `model/scaler.pkl`, dan `model/fitur.pkl`, sementara nama segmen, profil rata-rata, dan rekomendasi tindakan dicatat di `model/segmen.json`. Pada aplikasi web, data masukan pengguna ditransformasikan memakai `scaler.transform` (bukan `fit_transform`) dengan urutan fitur yang mengacu langsung pada `fitur.pkl`.
+
+| Segmen | Nama | Anggota | Ciri utama (simpangan terhadap rata-rata seluruh data) | Rata-rata nilai asli |
+| :--- | :--- | :--- | :--- | :--- |
+| 0 | Karyawan masa kerja awal-menengah tanpa lembur | 801 (54,5%) | Lembur −0,63 sd; pengalaman kerja −0,43 sd; pendapatan −0,42 sd | Usia 34,2 tahun; pengalaman 8,0 tahun; pendapatan 4.521; lembur 0% |
+| 1 | Karyawan senior berpengalaman dengan pendapatan tinggi | 343 (23,3%) | Pengalaman kerja +1,39 sd; pendapatan +1,34 sd; lama di perusahaan +1,09 sd; usia +0,93 sd; jeda promosi +0,88 sd | Usia 45,4 tahun; pengalaman 21,2 tahun; pendapatan 12.182; lembur 26% |
+| 2 | Karyawan masa kerja awal-menengah dengan beban lembur | 326 (22,2%) | Lembur +1,59 sd; pengalaman kerja −0,40 sd; pendapatan −0,37 sd | Usia 34,8 tahun; pengalaman 8,2 tahun; pendapatan 4.762; lembur 100% |
+
+Segmen 0 dan Segmen 2 mempunyai karakteristik usia, pengalaman kerja, dan pendapatan yang berdekatan, sehingga faktor pembeda utamanya terletak pada status lembur (0% berbanding 100%). Di sisi lain, Segmen 1 menghimpun karyawan senior berpendapatan dan masa kerja tinggi, dengan batas pemisahan terhadap dua segmen lainnya tergolong paling lemah (sebagaimana dicatat pada nilai Silhouette per klaster di Kesimpulan Pemilihan Model). Nilai `MonthlyIncome` dipertahankan sesuai satuan asli dataset tanpa konversi mata uang, dan saran tindakan masing-masing segmen dimuat oleh aplikasi dari kunci `tindakan_disarankan` pada `model/segmen.json`.
 
 ---
 
@@ -114,9 +125,31 @@ Ketiga varian memakai himpunan fitur dan penskalaan yang sama, sehingga yang dib
 
 ~~~text
 Kelompok-4_K-Means_IBM-HR-Employee-Attrition/
+├── app.py                               # [P14] Aplikasi web Streamlit (di akar)
+├── requirements.txt                     # [P14] Daftar pustaka (scikit-learn==1.6.1)
+├── alat.py                              # [P14] Salinan modul bersama (identik dengan versi P12)
 ├── README.md
-├── laporan/
-│   └── proposal.pdf                     # Proposal proyek akhir
+├── model/                               # [P14] Model final
+│   ├── model.pkl                        #   Model K-Means terlatih
+│   ├── scaler.pkl                       #   StandardScaler terlatih
+│   ├── fitur.pkl                        #   Daftar dan urutan 6 fitur
+│   └── segmen.json                      #   Nama segmen, profil, label/satuan, saran tindakan
+├── data/
+│   ├── kamus_data.csv                   # Dokumentasi arti, satuan, dan peran 33 kolom
+│   ├── keputusan_k.json                 # [P13] Keputusan k final kelompok
+│   ├── tabel_perbandingan.md            # [P13] Tabel perbandingan 3 kriteria
+│   ├── tabel_perbandingan.csv           # [P13] Versi CSV tabel perbandingan
+│   ├── pemilihan_fitur.json             # [P13] Keputusan himpunan fitur final
+│   ├── hasil_klaster.csv                # [P14] Data 6 fitur + nomor klaster + nama segmen
+│   └── contoh_nilai_masukan.csv         # [P14] Contoh isian untuk menguji formulir
+├── gambar/
+│   ├── eda_distribusi.png               # [P12] Histogram 12 fitur kandidat
+│   ├── eda_korelasi.png                 # [P12] Heatmap korelasi 12 fitur kandidat
+│   ├── varian1_elbow.png                # [P13] Kurva Elbow (Anggota 1)
+│   ├── varian2_silhouette.png           # [P13] Grafik & diagram Silhouette (Anggota 2)
+│   ├── varian3_davies_bouldin.png       # [P13] Grafik Davies-Bouldin & CH (Anggota 3)
+│   ├── pemilihan_fitur.png              # [P13] Perbandingan fitur & PCA klaster
+│   └── pemilihan_fitur_tambahan.png     # [P13] PCA PC1-PC2, PC1-PC3, dan heatmap profil klaster
 ├── Pertemuan_12_Penyiapan_Data/
 │   ├── data/
 │   │   ├── raw.csv                      # [P12] Salinan mentah dari Kaggle (tidak pernah diubah)
@@ -128,30 +161,18 @@ Kelompok-4_K-Means_IBM-HR-Employee-Attrition/
 │   ├── P13_Anggota_2_Varian_Silhouette.ipynb     # Varian 2 (Faqih)
 │   ├── P13_Anggota_3_Varian_Davies_Bouldin.ipynb # Varian 3 (Irfan)
 │   ├── P13_Kelompok_Perbandingan_dan_Fitur.ipynb # Bagian 5 (Kelompok)
-│   ├── varian1.json  varian2.json  varian3.json  # Hasil tiap varian
-│   └── model.pkl, scaler.pkl, fitur.pkl, segmen.json  # [P14] model final (menyusul)
-├── data/
-│   ├── kamus_data.csv                   # Dokumentasi arti, satuan, dan peran 33 kolom
-│   ├── keputusan_k.json                 # [P13] Keputusan k final kelompok
-│   ├── tabel_perbandingan.md            # [P13] Tabel perbandingan 3 kriteria
-│   ├── tabel_perbandingan.csv           # [P13] Versi CSV tabel perbandingan
-│   └── pemilihan_fitur.json             # [P13] Keputusan himpunan fitur final
-├── gambar/
-│   ├── eda_distribusi.png               # [P12] Histogram 12 fitur kandidat
-│   ├── eda_korelasi.png                 # [P12] Heatmap korelasi 12 fitur kandidat
-│   ├── varian1_elbow.png                # [P13] Kurva Elbow (Anggota 1)
-│   ├── varian2_silhouette.png           # [P13] Grafik & diagram Silhouette (Anggota 2)
-│   ├── varian3_davies_bouldin.png       # [P13] Grafik Davies-Bouldin & CH (Anggota 3)
-│   └── pemilihan_fitur.png              # [P13] Perbandingan fitur & PCA klaster
+│   └── varian1.json  varian2.json  varian3.json  # Hasil tiap varian
+├── Pertemuan_14_Aplikasi_Web/
+│   └── Pertemuan_14_Aplikasi_Web_Kelompok4.ipynb # [P14] Model final dan aplikasi web (Bagian 6-7)
 ├── notebook/
 │   └── 01_eksplorasi.ipynb              # Eksplorasi awal (arsip)
-├── app.py                               # [P14] Aplikasi web segmentasi karyawan
-└── requirements.txt                     # [P14] Daftar pustaka (scikit-learn==1.6.1)
+└── laporan/
+    └── proposal.pdf                     # Proposal proyek akhir
 ~~~
 
-> Catatan: folder kerja di Google Drive memakai struktur `data/`, `gambar/`, `model/` yang dibaca secara relatif oleh `alat.py`; struktur folder GitHub di atas mengikuti pohon luaran Pertemuan 12 dan 13.
+> Catatan: selama pengerjaan di Google Drive, folder kerja memakai struktur `data/`, `gambar/`, dan `model/` yang diakses secara relatif oleh `alat.py` serta notebook. Pada repositori GitHub, `app.py`, `requirements.txt`, dan folder `model/` diletakkan langsung di direktori akar agar dapat dibaca oleh aplikasi Streamlit, sedangkan berkas notebook dikelompokkan berdasarkan pertemuan.
 
-*(Berkas bertanda `[P12]` telah selesai pada Progres 1; berkas `[P13]` dan `[P14]` ditambahkan pada pertemuan berikutnya.)*
+*(Penanda `[P12]`, `[P13]`, dan `[P14]` menunjukkan tahap pertemuan penyusunan masing-masing berkas.)*
 
 ---
 
@@ -164,7 +185,15 @@ Kelompok-4_K-Means_IBM-HR-Employee-Attrition/
 4. Versi pustaka utama yang dicatat saat eksekusi di Colab: `scikit-learn == 1.6.1`.
 
 ### Menjalankan Aplikasi Web
-*(Petunjuk instalasi dan perintah menjalankan `app.py` akan ditambahkan pada Pertemuan 14 setelah model final disimpan.)*
+Aplikasi web sudah dapat diakses langsung tanpa perlu login di **https://kmeans-ibmhr-kelompok4.streamlit.app**. Pengguna cukup memasukkan profil satu karyawan (usia, pendapatan bulanan, total pengalaman kerja, lama bekerja di perusahaan, lama sejak promosi terakhir, dan status lembur) untuk melihat segmen yang paling sesuai, karakteristik segmen, posisi nilai terhadap rata-rata data, serta rekomendasi tindakan.
+
+Untuk menjalankan aplikasi secara lokal (disarankan menggunakan Python 3.12):
+1. Klon repositori ini dan masuk ke folder akar proyek melalui terminal.
+2. Pasang seluruh dependensi: `pip install -r requirements.txt`
+3. Jalankan server Streamlit: `python -m streamlit run app.py`
+4. Akses `http://localhost:8501` melalui peramban.
+
+Catatan publikasi: aplikasi dideploy di Streamlit Community Cloud dari branch `main` dengan berkas utama `app.py` pada lingkungan Python 3.12. Versi `scikit-learn` pada `requirements.txt` (`1.6.1`) sengaja disesuaikan dengan versi saat pelatihan model agar berkas `.pkl` dapat dimuat dengan aman tanpa kendala kompatibilitas.
 
 ---
 
