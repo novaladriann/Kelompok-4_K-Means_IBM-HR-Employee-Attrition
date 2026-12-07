@@ -55,7 +55,8 @@ Dataset yang digunakan adalah **IBM HR Analytics Employee Attrition & Performanc
 **Mengapa urutan kerja berbeda dari cabang klasifikasi?**  
 Pada klasifikasi (k-NN, Naive Bayes), urutan wajibnya adalah bersihkan data, pisahkan data latih dan uji, lalu skalakan agar statistik data uji tidak bocor ke pelatihan. Pada klastering tanpa label tidak ada pemisahan latih-uji; pembersihan dilakukan sekali atas seluruh data, dan yang dijaga adalah **kesamaan perlakuan serta skala antara notebook dan aplikasi web**.
 
-### Ringkasan Hasil Eksplorasi & Pembersihan (`01_penyiapan_data.ipynb`)
+### Ringkasan Hasil Eksplorasi & Pembersihan
+Sumber: [Notebook Pertemuan 12](Pertemuan_12_Penyiapan_Data/Pertemuan_12_Penyiapan_Data.ipynb).
 
 * **Nilai hilang & duplikat:** 0 sel kosong (0 nilai diimputasi) dan 0 baris duplikat identik (0 pengulangan `EmployeeNumber`).
 * **Perbedaan skala antarfitur:** Terjauh antara `MonthlyIncome` (min 1.009, max 19.999, std 4.707,96) dan `OverTime_Yes` (min 0, max 1, std 0,45), dengan rasio nilai maksimum **19.999 kali** (rasio standar deviasi **10.448 kali**) sehingga penskalaan wajib diterapkan saat pemodelan.
