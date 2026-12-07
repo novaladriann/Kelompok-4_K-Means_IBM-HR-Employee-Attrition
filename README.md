@@ -55,7 +55,9 @@ Dataset yang digunakan adalah **IBM HR Analytics Employee Attrition & Performanc
 **Mengapa urutan kerja berbeda dari cabang klasifikasi?**  
 Pada klasifikasi (k-NN, Naive Bayes), urutan wajibnya adalah bersihkan data, pisahkan data latih dan uji, lalu skalakan agar statistik data uji tidak bocor ke pelatihan. Pada klastering tanpa label tidak ada pemisahan latih-uji; pembersihan dilakukan sekali atas seluruh data, dan yang dijaga adalah **kesamaan perlakuan serta skala antara notebook dan aplikasi web**.
 
-### Ringkasan Hasil Eksplorasi & Pembersihan (`01_penyiapan_data.ipynb`)
+### Ringkasan Hasil Eksplorasi & Pembersihan
+
+Sumber: [Notebook Pertemuan 12](Pertemuan_12_Penyiapan_Data/Pertemuan_12_Penyiapan_Data.ipynb).
 
 * **Nilai hilang & duplikat:** 0 sel kosong (0 nilai diimputasi) dan 0 baris duplikat identik (0 pengulangan `EmployeeNumber`).
 * **Perbedaan skala antarfitur:** Terjauh antara `MonthlyIncome` (min 1.009, max 19.999, std 4.707,96) dan `OverTime_Yes` (min 0, max 1, std 0,45), dengan rasio nilai maksimum **19.999 kali** (rasio standar deviasi **10.448 kali**) sehingga penskalaan wajib diterapkan saat pemodelan.
@@ -111,7 +113,7 @@ Ketiga varian memakai himpunan fitur dan penskalaan yang sama, sehingga yang dib
 
 Pada tahap final, model dilatih kembali menggunakan Himpunan Fitur B (6 fitur: `Age`, `MonthlyIncome`, `TotalWorkingYears`, `YearsAtCompany`, `YearsSinceLastPromotion`, dan `OverTime_Yes`) dengan `k = 3`, `StandardScaler`, serta `KMeans` (`SEED = 42`, `n_init = 20`). Hasil evaluasi tetap konsisten dengan Bagian 5, yaitu Silhouette Score sebesar 0,3092, Davies-Bouldin Index sebesar 1,2465, serta stabilitas penuh terhadap variasi seed (rata-rata ARI = 1,000 pada empat seed uji). Artefak model disimpan melalui `joblib` ke `model/model.pkl`, `model/scaler.pkl`, dan `model/fitur.pkl`, sementara nama segmen, profil rata-rata, dan rekomendasi tindakan dicatat di `model/segmen.json`. Pada aplikasi web, data masukan pengguna ditransformasikan memakai `scaler.transform` (bukan `fit_transform`) dengan urutan fitur yang mengacu langsung pada `fitur.pkl`.
 
-| Segmen | Nama | Anggota | Ciri utama (simpangan terhadap rata-rata seluruh data) | Rata-rata nilai asli |
+| Segmen | Nama | Anggota | Ciri utama (simpangan terhadap rata-rata seluruh data) | Rata-rata nilai fitur setelah praproses (sebelum standardisasi) |
 | :--- | :--- | :--- | :--- | :--- |
 | 0 | Karyawan masa kerja awal-menengah tanpa lembur | 801 (54,5%) | Lembur −0,63 sd; pengalaman kerja −0,43 sd; pendapatan −0,42 sd | Usia 34,2 tahun; pengalaman 8,0 tahun; pendapatan 4.521; lembur 0% |
 | 1 | Karyawan senior berpengalaman dengan pendapatan tinggi | 343 (23,3%) | Pengalaman kerja +1,39 sd; pendapatan +1,34 sd; lama di perusahaan +1,09 sd; usia +0,93 sd; jeda promosi +0,88 sd | Usia 45,4 tahun; pengalaman 21,2 tahun; pendapatan 12.182; lembur 26% |
